@@ -1,0 +1,2 @@
+Breakpoint File Version 1.0
+33,true,"C:/Users/reetr/project_1/project_1.srcs/sim_1/new/sim_is_prime.v"
